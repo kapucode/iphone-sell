@@ -1,0 +1,35 @@
+@media screen and (max-width: 800px) {
+  #navbar li {
+    display: none;
+  }
+  
+  #navbar li:has(a > img) {
+    display: flex;
+  }
+  
+  #bottom-header-links a {
+    display: none;
+  }
+  
+  #bottom-header-links .btn {
+    display: flex;
+  }
+  
+  #main-content {
+    padding: 2rem;
+    overflow: hidden;
+  }
+  
+  
+  #image-picker li .description {
+    font-size: .8rem;
+  }
+  
+  #main-content #title {
+    margin-top: -15px;
+  }
+  
+  #main-content #subtitle {
+    font-size: 3rem;
+  }
+}
